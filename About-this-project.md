@@ -1,0 +1,18 @@
+This is a fork of the abandoned [aqtion-freebsd](https://github.com/Aquantia/aqtion-freebsd) driver, with support for the AQ2 family (AQC113/AQC113C/AQC113CS/AQC114CS/AQC115C/AQC116C).
+
+## How was this made?
+- Some OpenBSD code was ported directly.
+- We only looked at the Linux driver to understand register layout and operation protocols.  
+  Our intent is to avoid bringing in any GPL code.
+- Most patches were written by LLMs.<br>
+  Every change after `aae908c4cbb888dfc44939c813c14504b6a8d7ce` has been reviewed carefully by the maintainer.
+
+## Is it working?
+Yes.<br>
+Tested on FreeBSD 15.1 and OPNsense 26.1.
+
+## Project status
+All functions I use are working (though the scope is very limited).
+
+- Pending a full code review of the changes introduced in commit [aae908c4cbb888dfc44939c813c14504b6a8d7ce](https://github.com/albb0920/aqtion-freebsd-aq2/commit/aae908c4cbb888dfc44939c813c14504b6a8d7ce)
+- Pending additional testing to make the driver more mature
