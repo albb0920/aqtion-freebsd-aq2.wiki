@@ -1,4 +1,7 @@
-This is a fork of the abandoned [aqtion-freebsd](https://github.com/Aquantia/aqtion-freebsd) driver, with support for the AQ2 family (AQC113/AQC113C/AQC113CS/AQC114CS/AQC115C/AQC116C).
+This is a fork of the abandoned [aqtion-freebsd](https://github.com/Aquantia/aqtion-freebsd) driver, adding support for the AQ2 family chips
+(AQC113/AQC113C/AQC113CS/AQC114CS/AQC115C/AQC116C).
+
+**Please note that I don't have hardware to test anything other than AQC113C, your mileage may vary.**
 
 ## How is this made?
 - Some OpenBSD code was ported directly.
