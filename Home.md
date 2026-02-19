@@ -8,7 +8,7 @@ This is a fork of the abandoned [aqtion-freebsd](https://github.com/Aquantia/aqt
 - We only looked at the Linux driver to understand register layout and operation protocols.  
   Our intent is to avoid bringing in any GPL code.
 - Most patches were written by LLMs.<br>
-  Every change after `aae908c4cbb888dfc44939c813c14504b6a8d7ce` has been reviewed carefully by the maintainer.
+  Every change after `55fe5965ece8cee09a914630dbab8e03161990d0` has been reviewed carefully by the maintainer.
 
 ## Is it working?
 Yes.<br>
