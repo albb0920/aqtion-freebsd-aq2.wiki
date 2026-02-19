@@ -17,7 +17,7 @@ Tested on FreeBSD 15.1 and OPNsense 26.1.
 ## Project status
 All functions I use are working (though the scope is very limited).
 
-- Pending a full code review of the changes introduced in commit [aae908c4cbb888dfc44939c813c14504b6a8d7ce](https://github.com/albb0920/aqtion-freebsd-aq2/commit/aae908c4cbb888dfc44939c813c14504b6a8d7ce)
+- Pending a full code review of the changes introduced in commit [55fe5965ece8cee09a914630dbab8e03161990d0](https://github.com/albb0920/aqtion-freebsd-aq2/commit/55fe5965ece8cee09a914630dbab8e03161990d0)
 - Pending additional testing to make the driver more mature
 
 ## How to install
