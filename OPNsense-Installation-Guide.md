@@ -76,5 +76,12 @@ Click `Save`, then `Apply`.
 echo 'if_atlantic_load="YES"' >> /boot/loader.conf.local
 ```
 
+### Option C: Configure via rc.syshook
+I couldn't get the module to load at boot with either option A or B for some reason, but I was able to use the "early rc.syshook" mechanism to work. This is also done from the shell via SSH:
+```sh
+echo 'kldload if_atlantic' >/usr/local/etc/rc.syshook.d/early/50-atlantic
+chmod a+x /usr/local/etc/rc.syshook.d/early/50-atlantic
+```
+
 ## 8. Reboot
 Reboot your OPNsense instance (either through the Web UI or console), then confirm an `aq*` interface appears after reboot.
