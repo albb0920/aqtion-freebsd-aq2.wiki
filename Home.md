@@ -46,7 +46,7 @@ Original history before the first rebase is in the `before-rebase` branch.
 Not specific to this driver, if you cannot use large MTU (jumbo frame),
 you can try enabling TX abdication for better RX performance. (~48% uplift in issue #8)
 
-This might harm TX performance, so need benchmarking.
+This might harm TX performance, please do some benchmark before committing to this tweak
 
 ```
 # Runtime
