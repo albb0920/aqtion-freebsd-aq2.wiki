@@ -43,3 +43,17 @@ Old history is in the `before-rebase` branch.
 
 ### OPNsense
 See [OPNsense Installation Guide](https://github.com/albb0920/aqtion-freebsd-aq2/wiki/OPNsense-Installation-Guide)
+
+## Tuning
+Not specific to this driver, if you cannot use large MTU (jumbo frame),
+you can try enabling TX abdication for better RX performance. (~48% uplift in issue #8)
+
+This might harm TX performance, so need benchmarking.
+
+```
+# Runtime
+sysctl dev.aq.0.iflib.tx_abdicate=1
+
+# Or permanently
+echo "dev.aq.0.iflib.tx_abdicate=1" >> /boot/loader.conf
+```
