@@ -32,7 +32,7 @@ All functions I use are working (though the scope is very limited).
 ### OPNsense
 See [OPNsense Installation Guide](https://github.com/albb0920/aqtion-freebsd-aq2/wiki/OPNsense-Installation-Guide)
 
-## Notes on force pushes
+## Updating: Notes on force pushes
 `master` branch is rebased from FreeBSD in tree `aq` driver.
 
 If you want to update but `git pull` fails, please do this instead:
