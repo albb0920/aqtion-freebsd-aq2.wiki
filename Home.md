@@ -20,16 +20,6 @@ All functions I use are working (though the scope is very limited).
 - Pending a full code review of the changes introduced in commit [55fe5965ece8cee09a914630dbab8e03161990d0](https://github.com/albb0920/aqtion-freebsd-aq2/commit/55fe5965ece8cee09a914630dbab8e03161990d0)
 - Pending additional testing to make the driver more mature
 
-## Notes on force pushes
-`master` branch is rebased from FreeBSD in tree `aq` driver.
-
-If you want to update but `git pull` fails, please do this instead:
-```bash
-git fetch && git reset --hard origin/master
-```
-
-Original history before the first rebase is in the `before-rebase` branch.
-
 ## How to install
 ### FreeBSD
 * Make sure you have full FreeBSD source tree under `/usr/src`<br>
@@ -41,6 +31,16 @@ Original history before the first rebase is in the `before-rebase` branch.
 
 ### OPNsense
 See [OPNsense Installation Guide](https://github.com/albb0920/aqtion-freebsd-aq2/wiki/OPNsense-Installation-Guide)
+
+## Notes on force pushes
+`master` branch is rebased from FreeBSD in tree `aq` driver.
+
+If you want to update but `git pull` fails, please do this instead:
+```bash
+git fetch && git reset --hard origin/master
+```
+
+Original history before the first rebase is in the `before-rebase` branch.
 
 ## Tuning
 Not specific to this driver, if you cannot use large MTU (jumbo frame),
