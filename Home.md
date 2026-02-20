@@ -21,16 +21,14 @@ All functions I use are working (though the scope is very limited).
 - Pending additional testing to make the driver more mature
 
 ## Notes on force pushes
-Current `master` branch is being rebased against FreeBSD in tree `aq` driver.
+`master` branch is rebased from FreeBSD in tree `aq` driver.
 
-It's hard to do the rebase right in one shot, I'm still fixing each commit as I find new problems.
-
-Instead of doing `git pull` to update, please do this for now:
+If you want to update but `git pull` fails, please do this instead:
 ```bash
 git fetch && git reset --hard origin/master
 ```
 
-Old history is in the `before-rebase` branch.
+Original history before the first rebase is in the `before-rebase` branch.
 
 ## How to install
 ### FreeBSD
