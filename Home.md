@@ -20,6 +20,18 @@ All functions I use are working (though the scope is very limited).
 - Pending a full code review of the changes introduced in commit [55fe5965ece8cee09a914630dbab8e03161990d0](https://github.com/albb0920/aqtion-freebsd-aq2/commit/55fe5965ece8cee09a914630dbab8e03161990d0)
 - Pending additional testing to make the driver more mature
 
+## Note on force pushing
+Current master branch is being rebased against FreeBSD in tree aq driver.
+
+It's hard to do the rebase right in one shot, I'm still fixing each commit as I find new problems.
+
+Instead of doing `git pull` to update, please do this for now:
+```bash
+git fetch && git reset --hard origin/master
+```
+
+Old history is in the `before-rebase` branch.
+
 ## How to install
 ### FreeBSD
 * Make sure you have full FreeBSD source tree under `/usr/src`<br>
