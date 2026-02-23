@@ -32,15 +32,13 @@ All functions I use are working (though the scope is very limited).
 ### OPNsense
 See [OPNsense Installation Guide](https://github.com/albb0920/aqtion-freebsd-aq2/wiki/OPNsense-Installation-Guide)
 
-## Updating: Notes on force pushes
-`master` branch is rebased from FreeBSD in tree `aq` driver.
+## Notes on force pushes (i.e. How to update after checkout)
+To make future upstreaming easy, we might update old commits for fixes and commit message rewording.
 
 If you want to update but `git pull` fails, please do this instead:
 ```bash
 git fetch && git reset --hard origin/master
 ```
-
-Original history before the first rebase is in the `before-rebase` branch.
 
 ## Tuning
 Not specific to this driver, if you cannot use large MTU (jumbo frame),
