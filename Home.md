@@ -1,5 +1,12 @@
 This is a fork of the abandoned [aqtion-freebsd](https://github.com/Aquantia/aqtion-freebsd) driver, adding support for the AQ2 family chips
-(AQC113/AQC113C/AQC113CS/AQC114CS/AQC115C/AQC116C).
+<br>(AQC113/AQC113C/AQC113CS/AQC114CS/AQC115C/AQC116C).
+
+There are two generations of Aquantia (now Marvell) Multi-Gig NICs
+* Atlantic (`atl` in Linux driver)
+* Antigua (`atl2` in Linux driver, known as `AQ2` in OpenBSD and NetBSD drivers, which is our main reference)
+
+The now abandoned upstream FreeBSD driver only supported the first gen.<br>
+This fork has full support to all generations, with various bug fixes that also covers the 1st gen.
 
 **Please note that I don't have hardware to test anything other than AQC113C, your mileage may vary.**
 
